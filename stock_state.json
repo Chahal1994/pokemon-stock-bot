@@ -211,7 +211,7 @@
   },
   "Perfect Order Elite Trainer Box|Manta Trading|https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon": {
     "status": "In Stock",
-    "price": "$94.74 CAD",
+    "price": "$94.50 CAD",
     "product": "Perfect Order Elite Trainer Box",
     "retailer": "Manta Trading",
     "url": "https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon"
@@ -883,7 +883,7 @@
   },
   "30th Celebration Elite Trainer Box|Manta Trading|https://mantatrading.com/products/30th-celebration-elite-trainer-box-etb?ref=celadon": {
     "status": "In Stock",
-    "price": "$173.07 CAD",
+    "price": "$179.19 CAD",
     "product": "30th Celebration Elite Trainer Box",
     "retailer": "Manta Trading",
     "url": "https://mantatrading.com/products/30th-celebration-elite-trainer-box-etb?ref=celadon"
@@ -986,6 +986,13 @@
     "retailer": "Yume Cards",
     "url": "https://www.yumecards.ca/collections/english-box/products/pokemon-30th-celebration-booster-bundle?ref=celadon"
   },
+  "30th Celebration Booster Bundle|Manta Trading|https://mantatrading.com/collections/sealed-products/products/30th-celebration-booster-bundle?ref=celadon": {
+    "status": "In Stock",
+    "price": "$84.99 CAD",
+    "product": "30th Celebration Booster Bundle",
+    "retailer": "Manta Trading",
+    "url": "https://mantatrading.com/collections/sealed-products/products/30th-celebration-booster-bundle?ref=celadon"
+  },
   "30th Celebration Booster Bundle|Cardboard Hero|https://cardboardhero.com/collections/pokemon-pre-order-2/products/30th-celebration-booster-bundle?ref=celadon": {
     "status": "In Stock",
     "price": "$89.99 CAD",
@@ -999,13 +1006,6 @@
     "product": "30th Celebration Booster Bundle",
     "retailer": "Poke Jeux",
     "url": "https://www.pokejeux.ca/collections/pokemon-tcg-preorder/products/pre-order-pokemon-30th-celebration-booster-bundle?ref=celadon"
-  },
-  "30th Celebration Booster Bundle|Manta Trading|https://mantatrading.com/collections/sealed-products/products/30th-celebration-booster-bundle?ref=celadon": {
-    "status": "In Stock",
-    "price": "$94.44 CAD",
-    "product": "30th Celebration Booster Bundle",
-    "retailer": "Manta Trading",
-    "url": "https://mantatrading.com/collections/sealed-products/products/30th-celebration-booster-bundle?ref=celadon"
   },
   "30th Celebration Booster Bundle|Tistaminis|https://tistaminis.com/collections/pokemon/products/pokemon-30th-celebration-booster-bundle?aff=celadon": {
     "status": "In Stock",
