@@ -209,19 +209,19 @@
     "retailer": "Poke Jeux",
     "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me03-perfect-order-elite-trainer?ref=celadon"
   },
-  "Perfect Order Elite Trainer Box|Manta Trading|https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon": {
-    "status": "In Stock",
-    "price": "$94.50 CAD",
-    "product": "Perfect Order Elite Trainer Box",
-    "retailer": "Manta Trading",
-    "url": "https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon"
-  },
   "Perfect Order Elite Trainer Box|Springer Hobbies|https://springerhobbies.com/products/pokemon-me03-perfect-order-elite-trainer-box?ref=celadon": {
     "status": "In Stock",
     "price": "$94.95 CAD",
     "product": "Perfect Order Elite Trainer Box",
     "retailer": "Springer Hobbies",
     "url": "https://springerhobbies.com/products/pokemon-me03-perfect-order-elite-trainer-box?ref=celadon"
+  },
+  "Perfect Order Elite Trainer Box|Manta Trading|https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon": {
+    "status": "In Stock",
+    "price": "$95.69 CAD",
+    "product": "Perfect Order Elite Trainer Box",
+    "retailer": "Manta Trading",
+    "url": "https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon"
   },
   "Perfect Order Elite Trainer Box|Tistaminis|https://tistaminis.com/products/pokemon-me03-perfect-order-elite-trainer?aff=celadon": {
     "status": "In Stock",
@@ -883,7 +883,7 @@
   },
   "30th Celebration Elite Trainer Box|Manta Trading|https://mantatrading.com/products/30th-celebration-elite-trainer-box-etb?ref=celadon": {
     "status": "In Stock",
-    "price": "$179.19 CAD",
+    "price": "$178.71 CAD",
     "product": "30th Celebration Elite Trainer Box",
     "retailer": "Manta Trading",
     "url": "https://mantatrading.com/products/30th-celebration-elite-trainer-box-etb?ref=celadon"
