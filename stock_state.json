@@ -874,19 +874,19 @@
     "retailer": "Pokémon Center",
     "url": "https://www.pokemoncenter.com/en-ca/product/10-10416-112/celadon"
   },
-  "30th Celebration Elite Trainer Box|Manta Trading|https://mantatrading.com/products/30th-celebration-elite-trainer-box-etb?ref=celadon": {
-    "status": "In Stock",
-    "price": "$159.38 CAD",
-    "product": "30th Celebration Elite Trainer Box",
-    "retailer": "Manta Trading",
-    "url": "https://mantatrading.com/products/30th-celebration-elite-trainer-box-etb?ref=celadon"
-  },
   "30th Celebration Elite Trainer Box|Yume Cards|https://www.yumecards.ca/collections/english-box/products/pokemon-30th-celebration-elite-trainer-box?ref=celadon": {
     "status": "In Stock",
     "price": "$159.99 CAD",
     "product": "30th Celebration Elite Trainer Box",
     "retailer": "Yume Cards",
     "url": "https://www.yumecards.ca/collections/english-box/products/pokemon-30th-celebration-elite-trainer-box?ref=celadon"
+  },
+  "30th Celebration Elite Trainer Box|Manta Trading|https://mantatrading.com/products/30th-celebration-elite-trainer-box-etb?ref=celadon": {
+    "status": "In Stock",
+    "price": "$178.14 CAD",
+    "product": "30th Celebration Elite Trainer Box",
+    "retailer": "Manta Trading",
+    "url": "https://mantatrading.com/products/30th-celebration-elite-trainer-box-etb?ref=celadon"
   },
   "30th Celebration Elite Trainer Box|Banana Games|https://bananagames.ca/products/pokemon-tcg-30th-anniversary-celebrations-elite-trainer-box?ref=celadon": {
     "status": "In Stock",
