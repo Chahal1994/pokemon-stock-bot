@@ -335,13 +335,6 @@
     "retailer": "Poke Jeux",
     "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me2-5-ascended-heroes-booster-bundle?ref=celadon"
   },
-  "Ascended Heroes Booster Bundle|Tistaminis|https://tistaminis.com/products/pokemon-me2-5-ascended-heroes-booster-bundle?aff=celadon": {
-    "status": "In Stock",
-    "price": "$109.99 CAD",
-    "product": "Ascended Heroes Booster Bundle",
-    "retailer": "Tistaminis",
-    "url": "https://tistaminis.com/products/pokemon-me2-5-ascended-heroes-booster-bundle?aff=celadon"
-  },
   "Ascended Heroes Booster Bundle|Just-a-Hobby|https://www.justahobby.store/products/pokemon-ascended-heroes-booster-bundle-pre-order-wave-1-april-24?ref=celadon": {
     "status": "In Stock",
     "price": "$129.99 CAD",
@@ -355,6 +348,13 @@
     "product": "Ascended Heroes Booster Bundle",
     "retailer": "Zephyr Epic",
     "url": "https://zephyrepic.com/product/pokemon-mega-evolution-ascended-heroes-booster-bundle-pre-order-raffle/?ref=celadon"
+  },
+  "Ascended Heroes Booster Bundle|Tistaminis|https://tistaminis.com/products/pokemon-me2-5-ascended-heroes-booster-bundle?aff=celadon": {
+    "status": "Out of Stock",
+    "price": "$109.99 CAD",
+    "product": "Ascended Heroes Booster Bundle",
+    "retailer": "Tistaminis",
+    "url": "https://tistaminis.com/products/pokemon-me2-5-ascended-heroes-booster-bundle?aff=celadon"
   },
   "Ascended Heroes Booster Bundle|Hobbiesville|https://hobbiesville.com/products/pokemon-mega-evolutions-ascended-heroes-booster-bundle?ref=celadon": {
     "status": "Out of Stock",
@@ -566,13 +566,6 @@
     "retailer": "Walmart",
     "url": "https://click.linksynergy.com/deeplink?id=/uPUWIc4hBQ&mid=36751&murl=https%3A%2F%2Fwww.walmart.ca%2Fen%2Fip%2Fceladon%2F5XT2AUH59V49"
   },
-  "Chaos Rising Elite Trainer Box|Deck Out Gaming|https://deckoutgaming.ca/products/pokemon-me4-chaos-rising-elite-trainer-box-limit-1-per-person?ref=celadon": {
-    "status": "In Stock",
-    "price": "$109.99 CAD",
-    "product": "Chaos Rising Elite Trainer Box",
-    "retailer": "Deck Out Gaming",
-    "url": "https://deckoutgaming.ca/products/pokemon-me4-chaos-rising-elite-trainer-box-limit-1-per-person?ref=celadon"
-  },
   "Chaos Rising Elite Trainer Box|Just-a-Hobby|https://www.justahobby.store/products/pokemon-chaos-rising-elite-trainer-box-pre-order-may-22nd?ref=celadon": {
     "status": "In Stock",
     "price": "$114.99 CAD",
@@ -607,6 +600,13 @@
     "product": "Chaos Rising Elite Trainer Box",
     "retailer": "Springer Hobbies",
     "url": "https://springerhobbies.com/products/chaos-rising-elite-trainer-box?ref=celadon"
+  },
+  "Chaos Rising Elite Trainer Box|Deck Out Gaming|https://deckoutgaming.ca/products/pokemon-me4-chaos-rising-elite-trainer-box-limit-1-per-person?ref=celadon": {
+    "status": "Out of Stock",
+    "price": "$109.99 CAD",
+    "product": "Chaos Rising Elite Trainer Box",
+    "retailer": "Deck Out Gaming",
+    "url": "https://deckoutgaming.ca/products/pokemon-me4-chaos-rising-elite-trainer-box-limit-1-per-person?ref=celadon"
   },
   "Chaos Rising Elite Trainer Box|Poke Jeux|https://www.pokejeux.ca/collections/me04-chaos-rising-sealed-products/products/pre-order-pokemon-me04-chaos-rising-elite-trainer-box?ref=celadon": {
     "status": "Out of Stock",
@@ -883,7 +883,7 @@
   },
   "30th Celebration Elite Trainer Box|Manta Trading|https://mantatrading.com/products/30th-celebration-elite-trainer-box-etb?ref=celadon": {
     "status": "In Stock",
-    "price": "$178.14 CAD",
+    "price": "$182.24 CAD",
     "product": "30th Celebration Elite Trainer Box",
     "retailer": "Manta Trading",
     "url": "https://mantatrading.com/products/30th-celebration-elite-trainer-box-etb?ref=celadon"
@@ -1168,19 +1168,19 @@
     "retailer": "Yume Cards",
     "url": "https://www.yumecards.ca/products/pokemon-delta-reign-elite-trainer-box?ref=celadon"
   },
-  "Delta Reign Elite Trainer Box|Amazon|https://www.amazon.ca/gp/product/B0HG3MQDWP/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1": {
-    "status": "In Stock",
-    "price": "$121.93 CAD",
-    "product": "Delta Reign Elite Trainer Box",
-    "retailer": "Amazon",
-    "url": "https://www.amazon.ca/gp/product/B0HG3MQDWP/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1"
-  },
   "Delta Reign Elite Trainer Box|Tistaminis|https://tistaminis.com/collections/pokemon-preorders/products/pokemon-me06-delta-reign-elite-trainer?aff=celadon": {
     "status": "In Stock",
     "price": "$135.00 CAD",
     "product": "Delta Reign Elite Trainer Box",
     "retailer": "Tistaminis",
     "url": "https://tistaminis.com/collections/pokemon-preorders/products/pokemon-me06-delta-reign-elite-trainer?aff=celadon"
+  },
+  "Delta Reign Elite Trainer Box|Amazon|https://www.amazon.ca/gp/product/B0HG3MQDWP/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1": {
+    "status": "Out of Stock",
+    "price": "$94.98 CAD",
+    "product": "Delta Reign Elite Trainer Box",
+    "retailer": "Amazon",
+    "url": "https://www.amazon.ca/gp/product/B0HG3MQDWP/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1"
   },
   "Delta Reign Elite Trainer Box|Cardboard Hero|https://cardboardhero.com/collections/pokemon-pre-order-2/products/delta-reign-elite-trainer-box?ref=celadon": {
     "status": "Out of Stock",
