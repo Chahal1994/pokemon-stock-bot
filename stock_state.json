@@ -545,13 +545,6 @@
     "retailer": "Cardboard Hero",
     "url": "https://cardboardhero.com/products/mega-evolution-chaos-rising-booster-bundle-case-of-25?ref=celadon"
   },
-  "Chaos Rising Elite Trainer Box|Yume Cards|https://www.yumecards.ca/products/pokemon-chaos-rising-elite-trainer-box?ref=celadon": {
-    "status": "In Stock",
-    "price": "$89.99 CAD",
-    "product": "Chaos Rising Elite Trainer Box",
-    "retailer": "Yume Cards",
-    "url": "https://www.yumecards.ca/products/pokemon-chaos-rising-elite-trainer-box?ref=celadon"
-  },
   "Chaos Rising Elite Trainer Box|Cardboard Hero|https://cardboardhero.com/products/mega-evolution-chaos-rising-elite-trainer-box?ref=celadon": {
     "status": "In Stock",
     "price": "$89.99 CAD",
@@ -565,6 +558,13 @@
     "product": "Chaos Rising Elite Trainer Box",
     "retailer": "Walmart",
     "url": "https://click.linksynergy.com/deeplink?id=/uPUWIc4hBQ&mid=36751&murl=https%3A%2F%2Fwww.walmart.ca%2Fen%2Fip%2Fceladon%2F5XT2AUH59V49"
+  },
+  "Chaos Rising Elite Trainer Box|Yume Cards|https://www.yumecards.ca/products/pokemon-chaos-rising-elite-trainer-box?ref=celadon": {
+    "status": "In Stock",
+    "price": "$99.99 CAD",
+    "product": "Chaos Rising Elite Trainer Box",
+    "retailer": "Yume Cards",
+    "url": "https://www.yumecards.ca/products/pokemon-chaos-rising-elite-trainer-box?ref=celadon"
   },
   "Chaos Rising Elite Trainer Box|Just-a-Hobby|https://www.justahobby.store/products/pokemon-chaos-rising-elite-trainer-box-pre-order-may-22nd?ref=celadon": {
     "status": "In Stock",
@@ -685,19 +685,19 @@
     "retailer": "Pokémon Center",
     "url": "https://www.pokemoncenter.com/en-ca/product/10-10399-112/pokemon-tcg-mega-evolution-chaos-rising-pokemon-center-elite-trainer-box/celadon"
   },
-  "Pitch Black Booster Bundle|Yume Cards|https://www.yumecards.ca/collections/english-box/products/pokemon-pitch-black-booster-bundle?ref=celadon": {
-    "status": "In Stock",
-    "price": "$43.99 CAD",
-    "product": "Pitch Black Booster Bundle",
-    "retailer": "Yume Cards",
-    "url": "https://www.yumecards.ca/collections/english-box/products/pokemon-pitch-black-booster-bundle?ref=celadon"
-  },
   "Pitch Black Booster Bundle|Springer Hobbies|https://springerhobbies.com/collections/pokemon-tcg/products/pokemon-mega-evolution-pitch-black-booster-bundle?ref=celadon": {
     "status": "In Stock",
     "price": "$44.95 CAD",
     "product": "Pitch Black Booster Bundle",
     "retailer": "Springer Hobbies",
     "url": "https://springerhobbies.com/collections/pokemon-tcg/products/pokemon-mega-evolution-pitch-black-booster-bundle?ref=celadon"
+  },
+  "Pitch Black Booster Bundle|Yume Cards|https://www.yumecards.ca/collections/english-box/products/pokemon-pitch-black-booster-bundle?ref=celadon": {
+    "status": "In Stock",
+    "price": "$44.99 CAD",
+    "product": "Pitch Black Booster Bundle",
+    "retailer": "Yume Cards",
+    "url": "https://www.yumecards.ca/collections/english-box/products/pokemon-pitch-black-booster-bundle?ref=celadon"
   },
   "Pitch Black Booster Bundle|Walmart|https://click.linksynergy.com/deeplink?id=/uPUWIc4hBQ&mid=36751&murl=https%3A%2F%2Fwww.walmart.ca%2Fen%2Fip%2Fceladon%2F0XGIAP6US5AO": {
     "status": "In Stock",
@@ -792,7 +792,7 @@
   },
   "Pitch Black Elite Trainer Box|Yume Cards|https://www.yumecards.ca/products/pokemon-pitch-black-elite-trainer-box?ref=celadon": {
     "status": "In Stock",
-    "price": "$89.99 CAD",
+    "price": "$99.99 CAD",
     "product": "Pitch Black Elite Trainer Box",
     "retailer": "Yume Cards",
     "url": "https://www.yumecards.ca/products/pokemon-pitch-black-elite-trainer-box?ref=celadon"
@@ -883,7 +883,7 @@
   },
   "30th Celebration Elite Trainer Box|Manta Trading|https://mantatrading.com/products/30th-celebration-elite-trainer-box-etb?ref=celadon": {
     "status": "In Stock",
-    "price": "$186.14 CAD",
+    "price": "$181.68 CAD",
     "product": "30th Celebration Elite Trainer Box",
     "retailer": "Manta Trading",
     "url": "https://mantatrading.com/products/30th-celebration-elite-trainer-box-etb?ref=celadon"
@@ -979,19 +979,19 @@
     "retailer": "Pokémon Center",
     "url": "https://www.pokemoncenter.com/en-ca/product/10-10447-111/celadon"
   },
-  "30th Celebration Booster Bundle|Yume Cards|https://www.yumecards.ca/collections/english-box/products/pokemon-30th-celebration-booster-bundle?ref=celadon": {
-    "status": "In Stock",
-    "price": "$79.99 CAD",
-    "product": "30th Celebration Booster Bundle",
-    "retailer": "Yume Cards",
-    "url": "https://www.yumecards.ca/collections/english-box/products/pokemon-30th-celebration-booster-bundle?ref=celadon"
-  },
   "30th Celebration Booster Bundle|Manta Trading|https://mantatrading.com/collections/sealed-products/products/30th-celebration-booster-bundle?ref=celadon": {
     "status": "In Stock",
     "price": "$84.99 CAD",
     "product": "30th Celebration Booster Bundle",
     "retailer": "Manta Trading",
     "url": "https://mantatrading.com/collections/sealed-products/products/30th-celebration-booster-bundle?ref=celadon"
+  },
+  "30th Celebration Booster Bundle|Yume Cards|https://www.yumecards.ca/collections/english-box/products/pokemon-30th-celebration-booster-bundle?ref=celadon": {
+    "status": "In Stock",
+    "price": "$84.99 CAD",
+    "product": "30th Celebration Booster Bundle",
+    "retailer": "Yume Cards",
+    "url": "https://www.yumecards.ca/collections/english-box/products/pokemon-30th-celebration-booster-bundle?ref=celadon"
   },
   "30th Celebration Booster Bundle|Poke Jeux|https://www.pokejeux.ca/collections/pokemon-tcg-preorder/products/pre-order-pokemon-30th-celebration-booster-bundle?ref=celadon": {
     "status": "In Stock",
@@ -1070,12 +1070,12 @@
     "retailer": "Pokémon Center",
     "url": "https://www.pokemoncenter.com/en-ca/product/10-10451-115/celadon"
   },
-  "Delta Reign Booster Bundle|Cardboard Hero|https://cardboardhero.com/collections/pokemon-pre-order-2/products/delta-reign-booster-bundle?ref=celadon": {
+  "Delta Reign Booster Bundle|Yume Cards|https://www.yumecards.ca/products/pokemon-delta-reign-booster-bundle?ref=celadon": {
     "status": "In Stock",
     "price": "$39.99 CAD",
     "product": "Delta Reign Booster Bundle",
-    "retailer": "Cardboard Hero",
-    "url": "https://cardboardhero.com/collections/pokemon-pre-order-2/products/delta-reign-booster-bundle?ref=celadon"
+    "retailer": "Yume Cards",
+    "url": "https://www.yumecards.ca/products/pokemon-delta-reign-booster-bundle?ref=celadon"
   },
   "Delta Reign Booster Bundle|Hobbiesville|https://hobbiesville.com/products/pokemon-tcg-mega-set-6-delta-reign-booster-bundle-pre-order?ref=celadon": {
     "status": "In Stock",
@@ -1083,13 +1083,6 @@
     "product": "Delta Reign Booster Bundle",
     "retailer": "Hobbiesville",
     "url": "https://hobbiesville.com/products/pokemon-tcg-mega-set-6-delta-reign-booster-bundle-pre-order?ref=celadon"
-  },
-  "Delta Reign Booster Bundle|Yume Cards|https://www.yumecards.ca/products/pokemon-delta-reign-booster-bundle?ref=celadon": {
-    "status": "In Stock",
-    "price": "$42.99 CAD",
-    "product": "Delta Reign Booster Bundle",
-    "retailer": "Yume Cards",
-    "url": "https://www.yumecards.ca/products/pokemon-delta-reign-booster-bundle?ref=celadon"
   },
   "Delta Reign Booster Bundle|Banana Games|https://bananagames.ca/products/preorder-pokemon-tcg-mega-evolution-delta-reign-booster-bundle?ref=celadon": {
     "status": "In Stock",
@@ -1111,6 +1104,13 @@
     "product": "Delta Reign Booster Bundle",
     "retailer": "Banana Games",
     "url": "https://bananagames.ca/products/preorder-pokemon-tcg-mega-evolution-delta-reign-booster-bundle?ref=celadon&variant=48791099736256"
+  },
+  "Delta Reign Booster Bundle|Cardboard Hero|https://cardboardhero.com/collections/pokemon-pre-order-2/products/delta-reign-booster-bundle?ref=celadon": {
+    "status": "Out of Stock",
+    "price": "$39.99 CAD",
+    "product": "Delta Reign Booster Bundle",
+    "retailer": "Cardboard Hero",
+    "url": "https://cardboardhero.com/collections/pokemon-pre-order-2/products/delta-reign-booster-bundle?ref=celadon"
   },
   "Delta Reign Booster Bundle|Amazon|https://www.amazon.ca/gp/product/B0HG3RVZLW/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1": {
     "status": "Out of Stock",
@@ -1161,6 +1161,13 @@
     "retailer": "Pokémon Center",
     "url": " https://www.pokemoncenter.com/en-ca/product/10-10439-109/celadon"
   },
+  "Delta Reign Elite Trainer Box|Yume Cards|https://www.yumecards.ca/products/pokemon-delta-reign-elite-trainer-box?ref=celadon": {
+    "status": "In Stock",
+    "price": "$99.99 CAD",
+    "product": "Delta Reign Elite Trainer Box",
+    "retailer": "Yume Cards",
+    "url": "https://www.yumecards.ca/products/pokemon-delta-reign-elite-trainer-box?ref=celadon"
+  },
   "Delta Reign Elite Trainer Box|Tistaminis|https://tistaminis.com/collections/pokemon-preorders/products/pokemon-me06-delta-reign-elite-trainer?aff=celadon": {
     "status": "In Stock",
     "price": "$135.00 CAD",
@@ -1181,13 +1188,6 @@
     "product": "Delta Reign Elite Trainer Box",
     "retailer": "Cardboard Hero",
     "url": "https://cardboardhero.com/collections/pokemon-pre-order-2/products/delta-reign-elite-trainer-box?ref=celadon"
-  },
-  "Delta Reign Elite Trainer Box|Yume Cards|https://www.yumecards.ca/products/pokemon-delta-reign-elite-trainer-box?ref=celadon": {
-    "status": "Out of Stock",
-    "price": "$99.99 CAD",
-    "product": "Delta Reign Elite Trainer Box",
-    "retailer": "Yume Cards",
-    "url": "https://www.yumecards.ca/products/pokemon-delta-reign-elite-trainer-box?ref=celadon"
   },
   "Delta Reign Elite Trainer Box|Video Games Plus|https://videogamesplus.ca/products/pokemon-tcg-mega-set-6-delta-reign-elite-trainer-pre-order?bg_ref=J3bjb4BGL5": {
     "status": "Out of Stock",
