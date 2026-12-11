@@ -286,19 +286,19 @@
     "retailer": "Amazon",
     "url": "https://www.amazon.ca/gp/product/B0GFZV1ZVV/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1"
   },
-  "Perfect Order Elite Trainer Box|EB Games|https://www.ebgames.ca/Trading%20Cards/Games/962109/celadon": {
-    "status": "Unknown",
-    "price": "TBA",
-    "product": "Perfect Order Elite Trainer Box",
-    "retailer": "EB Games",
-    "url": "https://www.ebgames.ca/Trading%20Cards/Games/962109/celadon"
-  },
   "Perfect Order Elite Trainer Box|Banana Games|https://bananagames.ca/products/pokemon-tcg-mega-evolution-perfect-order-elite-trainer-box-copy?ref=celadon": {
     "status": "Unknown",
     "price": "TBA",
     "product": "Perfect Order Elite Trainer Box",
     "retailer": "Banana Games",
     "url": "https://bananagames.ca/products/pokemon-tcg-mega-evolution-perfect-order-elite-trainer-box-copy?ref=celadon"
+  },
+  "Perfect Order Elite Trainer Box|EB Games|https://www.ebgames.ca/Trading%20Cards/Games/962109/celadon": {
+    "status": "Unknown",
+    "price": "TBA",
+    "product": "Perfect Order Elite Trainer Box",
+    "retailer": "EB Games",
+    "url": "https://www.ebgames.ca/Trading%20Cards/Games/962109/celadon"
   },
   "Perfect Order Pokémon Center Elite Trainer Box|Yume Cards|https://www.yumecards.ca/products/perfect-order-pokemon-center-elite-trainer-box?ref=celadon": {
     "status": "Out of Stock",
@@ -412,19 +412,19 @@
     "retailer": "Pokémon Center",
     "url": "https://www.pokemoncenter.com/en-ca/product/10-10311-114/pokemon-tcg-mega-evolution-ascended-heroes-booster-bundle-6-packs/celadon"
   },
-  "Ascended Heroes Booster Bundle|Banana Games|https://bananagames.ca/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-bundle-sealed-case-25-bundles-1?ref=celadon": {
-    "status": "Unknown",
-    "price": "TBA",
-    "product": "Ascended Heroes Booster Bundle",
-    "retailer": "Banana Games",
-    "url": "https://bananagames.ca/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-bundle-sealed-case-25-bundles-1?ref=celadon"
-  },
   "Ascended Heroes Booster Bundle|EB Games|https://www.ebgames.ca/Trading%20Cards/Games/960539/celadon": {
     "status": "Unknown",
     "price": "TBA",
     "product": "Ascended Heroes Booster Bundle",
     "retailer": "EB Games",
     "url": "https://www.ebgames.ca/Trading%20Cards/Games/960539/celadon"
+  },
+  "Ascended Heroes Booster Bundle|Banana Games|https://bananagames.ca/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-bundle-sealed-case-25-bundles-1?ref=celadon": {
+    "status": "Unknown",
+    "price": "TBA",
+    "product": "Ascended Heroes Booster Bundle",
+    "retailer": "Banana Games",
+    "url": "https://bananagames.ca/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-bundle-sealed-case-25-bundles-1?ref=celadon"
   },
   "Chaos Rising Booster Bundle|Card Board Gaming|https://www.cardboardgaming.ca/products/chaos-rising-booster-bundle?ref=celadon": {
     "status": "In Stock",
@@ -594,19 +594,19 @@
     "retailer": "Zephyr Epic",
     "url": "https://zephyrepic.com/product/pokemon-mega-evolution-chaos-rising-elite-trainer-box-pre-order-raffle/?ref=celadon"
   },
-  "Chaos Rising Elite Trainer Box|Hobbiesville|https://hobbiesville.com/products/app-exclusive-pokemon-tcg-mega-evolution-set-4-chaos-rising-elite-trainer-box-pre-order?ref=celadon": {
-    "status": "Out of Stock",
-    "price": "$89.95 CAD",
-    "product": "Chaos Rising Elite Trainer Box",
-    "retailer": "Hobbiesville",
-    "url": "https://hobbiesville.com/products/app-exclusive-pokemon-tcg-mega-evolution-set-4-chaos-rising-elite-trainer-box-pre-order?ref=celadon"
-  },
   "Chaos Rising Elite Trainer Box|Springer Hobbies|https://springerhobbies.com/products/chaos-rising-elite-trainer-box?ref=celadon": {
     "status": "Out of Stock",
     "price": "$89.95 CAD",
     "product": "Chaos Rising Elite Trainer Box",
     "retailer": "Springer Hobbies",
     "url": "https://springerhobbies.com/products/chaos-rising-elite-trainer-box?ref=celadon"
+  },
+  "Chaos Rising Elite Trainer Box|Hobbiesville|https://hobbiesville.com/products/app-exclusive-pokemon-tcg-mega-evolution-set-4-chaos-rising-elite-trainer-box-pre-order?ref=celadon": {
+    "status": "Out of Stock",
+    "price": "$89.95 CAD",
+    "product": "Chaos Rising Elite Trainer Box",
+    "retailer": "Hobbiesville",
+    "url": "https://hobbiesville.com/products/app-exclusive-pokemon-tcg-mega-evolution-set-4-chaos-rising-elite-trainer-box-pre-order?ref=celadon"
   },
   "Chaos Rising Elite Trainer Box|Poke Jeux|https://www.pokejeux.ca/collections/me04-chaos-rising-sealed-products/products/pre-order-pokemon-me04-chaos-rising-elite-trainer-box?ref=celadon": {
     "status": "Out of Stock",
