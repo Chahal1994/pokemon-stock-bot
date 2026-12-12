@@ -594,19 +594,19 @@
     "retailer": "Zephyr Epic",
     "url": "https://zephyrepic.com/product/pokemon-mega-evolution-chaos-rising-elite-trainer-box-pre-order-raffle/?ref=celadon"
   },
-  "Chaos Rising Elite Trainer Box|Springer Hobbies|https://springerhobbies.com/products/chaos-rising-elite-trainer-box?ref=celadon": {
-    "status": "Out of Stock",
-    "price": "$89.95 CAD",
-    "product": "Chaos Rising Elite Trainer Box",
-    "retailer": "Springer Hobbies",
-    "url": "https://springerhobbies.com/products/chaos-rising-elite-trainer-box?ref=celadon"
-  },
   "Chaos Rising Elite Trainer Box|Hobbiesville|https://hobbiesville.com/products/app-exclusive-pokemon-tcg-mega-evolution-set-4-chaos-rising-elite-trainer-box-pre-order?ref=celadon": {
     "status": "Out of Stock",
     "price": "$89.95 CAD",
     "product": "Chaos Rising Elite Trainer Box",
     "retailer": "Hobbiesville",
     "url": "https://hobbiesville.com/products/app-exclusive-pokemon-tcg-mega-evolution-set-4-chaos-rising-elite-trainer-box-pre-order?ref=celadon"
+  },
+  "Chaos Rising Elite Trainer Box|Springer Hobbies|https://springerhobbies.com/products/chaos-rising-elite-trainer-box?ref=celadon": {
+    "status": "Out of Stock",
+    "price": "$89.95 CAD",
+    "product": "Chaos Rising Elite Trainer Box",
+    "retailer": "Springer Hobbies",
+    "url": "https://springerhobbies.com/products/chaos-rising-elite-trainer-box?ref=celadon"
   },
   "Chaos Rising Elite Trainer Box|Poke Jeux|https://www.pokejeux.ca/collections/me04-chaos-rising-sealed-products/products/pre-order-pokemon-me04-chaos-rising-elite-trainer-box?ref=celadon": {
     "status": "Out of Stock",
@@ -664,19 +664,19 @@
     "retailer": "EB Games",
     "url": "https://www.ebgames.ca/Trading%20Cards/Games/965111/celadon"
   },
-  "Chaos Rising Elite Trainer Box|Cardboard Hero|https://cardboardhero.com/products/mega-evolution-chaos-rising-elite-trainer-box-case?ref=celadon": {
-    "status": "Unknown",
-    "price": "TBA",
-    "product": "Chaos Rising Elite Trainer Box",
-    "retailer": "Cardboard Hero",
-    "url": "https://cardboardhero.com/products/mega-evolution-chaos-rising-elite-trainer-box-case?ref=celadon"
-  },
   "Chaos Rising Elite Trainer Box|Card Board Gaming|https://www.cardboardgaming.ca/products/chaos-rising-elite-trainer-box?ref=celadon": {
     "status": "Unknown",
     "price": "TBA",
     "product": "Chaos Rising Elite Trainer Box",
     "retailer": "Card Board Gaming",
     "url": "https://www.cardboardgaming.ca/products/chaos-rising-elite-trainer-box?ref=celadon"
+  },
+  "Chaos Rising Elite Trainer Box|Cardboard Hero|https://cardboardhero.com/products/mega-evolution-chaos-rising-elite-trainer-box-case?ref=celadon": {
+    "status": "Unknown",
+    "price": "TBA",
+    "product": "Chaos Rising Elite Trainer Box",
+    "retailer": "Cardboard Hero",
+    "url": "https://cardboardhero.com/products/mega-evolution-chaos-rising-elite-trainer-box-case?ref=celadon"
   },
   "Chaos Rising Pokémon Center Elite Trainer Box|Pokémon Center|https://www.pokemoncenter.com/en-ca/product/10-10399-112/pokemon-tcg-mega-evolution-chaos-rising-pokemon-center-elite-trainer-box/celadon": {
     "status": "Unknown",
@@ -1084,19 +1084,19 @@
     "retailer": "Hobbiesville",
     "url": "https://hobbiesville.com/products/pokemon-tcg-mega-set-6-delta-reign-booster-bundle-pre-order?ref=celadon"
   },
-  "Delta Reign Booster Bundle|Banana Games|https://bananagames.ca/products/preorder-pokemon-tcg-mega-evolution-delta-reign-booster-bundle?ref=celadon": {
-    "status": "In Stock",
-    "price": "$54.95 CAD",
-    "product": "Delta Reign Booster Bundle",
-    "retailer": "Banana Games",
-    "url": "https://bananagames.ca/products/preorder-pokemon-tcg-mega-evolution-delta-reign-booster-bundle?ref=celadon"
-  },
   "Delta Reign Booster Bundle|Tistaminis|https://tistaminis.com/collections/pokemon-preorders/products/pokemon-me06-delta-reign-booster-bundle?aff=celadon": {
     "status": "In Stock",
     "price": "$54.95 CAD",
     "product": "Delta Reign Booster Bundle",
     "retailer": "Tistaminis",
     "url": "https://tistaminis.com/collections/pokemon-preorders/products/pokemon-me06-delta-reign-booster-bundle?aff=celadon"
+  },
+  "Delta Reign Booster Bundle|Banana Games|https://bananagames.ca/products/preorder-pokemon-tcg-mega-evolution-delta-reign-booster-bundle?ref=celadon": {
+    "status": "In Stock",
+    "price": "$54.95 CAD",
+    "product": "Delta Reign Booster Bundle",
+    "retailer": "Banana Games",
+    "url": "https://bananagames.ca/products/preorder-pokemon-tcg-mega-evolution-delta-reign-booster-bundle?ref=celadon"
   },
   "Delta Reign Booster Bundle|Banana Games|https://bananagames.ca/products/preorder-pokemon-tcg-mega-evolution-delta-reign-booster-bundle?ref=celadon&variant=48791099736256": {
     "status": "In Stock",
@@ -1114,7 +1114,7 @@
   },
   "Delta Reign Booster Bundle|Amazon|https://www.amazon.ca/gp/product/B0HG3RVZLW/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1": {
     "status": "Out of Stock",
-    "price": "$44.95 CAD",
+    "price": "$42.95 CAD",
     "product": "Delta Reign Booster Bundle",
     "retailer": "Amazon",
     "url": "https://www.amazon.ca/gp/product/B0HG3RVZLW/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1"
