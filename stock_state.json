@@ -204,7 +204,7 @@
   },
   "Perfect Order Elite Trainer Box|Manta Trading|https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon": {
     "status": "In Stock",
-    "price": "$87.29 CAD",
+    "price": "$82.22 CAD",
     "product": "Perfect Order Elite Trainer Box",
     "retailer": "Manta Trading",
     "url": "https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon"
@@ -1077,6 +1077,13 @@
     "retailer": "Yume Cards",
     "url": "https://www.yumecards.ca/products/pokemon-delta-reign-booster-bundle?ref=celadon"
   },
+  "Delta Reign Booster Bundle|Amazon|https://www.amazon.ca/gp/product/B0HG3RVZLW/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1": {
+    "status": "In Stock",
+    "price": "$42.95 CAD",
+    "product": "Delta Reign Booster Bundle",
+    "retailer": "Amazon",
+    "url": "https://www.amazon.ca/gp/product/B0HG3RVZLW/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1"
+  },
   "Delta Reign Booster Bundle|Hobbiesville|https://hobbiesville.com/products/pokemon-tcg-mega-set-6-delta-reign-booster-bundle-pre-order?ref=celadon": {
     "status": "In Stock",
     "price": "$42.95 CAD",
@@ -1111,13 +1118,6 @@
     "product": "Delta Reign Booster Bundle",
     "retailer": "Cardboard Hero",
     "url": "https://cardboardhero.com/collections/pokemon-pre-order-2/products/delta-reign-booster-bundle?ref=celadon"
-  },
-  "Delta Reign Booster Bundle|Amazon|https://www.amazon.ca/gp/product/B0HG3RVZLW/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1": {
-    "status": "Out of Stock",
-    "price": "$42.95 CAD",
-    "product": "Delta Reign Booster Bundle",
-    "retailer": "Amazon",
-    "url": "https://www.amazon.ca/gp/product/B0HG3RVZLW/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1"
   },
   "Delta Reign Booster Bundle|Video Games Plus|https://videogamesplus.ca/products/pokemon-tcg-mega-evolution-delta-reign-booster-bundle-pre-order?bg_ref=J3bjb4BGL5": {
     "status": "Out of Stock",
@@ -1177,7 +1177,7 @@
   },
   "Delta Reign Elite Trainer Box|Amazon|https://www.amazon.ca/gp/product/B0HG3MQDWP/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1": {
     "status": "Out of Stock",
-    "price": "$94.98 CAD",
+    "price": "$94.95 CAD",
     "product": "Delta Reign Elite Trainer Box",
     "retailer": "Amazon",
     "url": "https://www.amazon.ca/gp/product/B0HG3MQDWP/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1"
