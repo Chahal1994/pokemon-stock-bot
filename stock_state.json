@@ -211,7 +211,7 @@
   },
   "Perfect Order Elite Trainer Box|Manta Trading|https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon": {
     "status": "In Stock",
-    "price": "$94.85 CAD",
+    "price": "$94.46 CAD",
     "product": "Perfect Order Elite Trainer Box",
     "retailer": "Manta Trading",
     "url": "https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon"
@@ -426,13 +426,6 @@
     "retailer": "Banana Games",
     "url": "https://bananagames.ca/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-bundle-sealed-case-25-bundles-1?ref=celadon"
   },
-  "Chaos Rising Booster Bundle|Card Board Gaming|https://www.cardboardgaming.ca/products/chaos-rising-booster-bundle?ref=celadon": {
-    "status": "In Stock",
-    "price": "$42.00 CAD",
-    "product": "Chaos Rising Booster Bundle",
-    "retailer": "Card Board Gaming",
-    "url": "https://www.cardboardgaming.ca/products/chaos-rising-booster-bundle?ref=celadon"
-  },
   "Chaos Rising Booster Bundle|Yume Cards|https://www.yumecards.ca/products/pokemon-chaos-rising-booster-bundle?ref=celadon": {
     "status": "In Stock",
     "price": "$42.99 CAD",
@@ -488,6 +481,13 @@
     "product": "Chaos Rising Booster Bundle",
     "retailer": "Springer Hobbies",
     "url": "https://springerhobbies.com/products/chaos-rising-booster-bundle?ref=celadon"
+  },
+  "Chaos Rising Booster Bundle|Card Board Gaming|https://www.cardboardgaming.ca/products/chaos-rising-booster-bundle?ref=celadon": {
+    "status": "Out of Stock",
+    "price": "$42.00 CAD",
+    "product": "Chaos Rising Booster Bundle",
+    "retailer": "Card Board Gaming",
+    "url": "https://www.cardboardgaming.ca/products/chaos-rising-booster-bundle?ref=celadon"
   },
   "Chaos Rising Booster Bundle|Amazon|https://www.amazon.ca/gp/product/B0GR6Q72ND/?tag=celadon00-20&smid=A3DWYIK6Y9EEQB&aod=1": {
     "status": "Out of Stock",
