@@ -209,6 +209,13 @@
     "retailer": "Poke Jeux",
     "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me03-perfect-order-elite-trainer?ref=celadon"
   },
+  "Perfect Order Elite Trainer Box|Yume Cards|https://www.yumecards.ca/products/pokemon-perfect-order-elite-trainer-box?ref=celadon": {
+    "status": "In Stock",
+    "price": "$89.99 CAD",
+    "product": "Perfect Order Elite Trainer Box",
+    "retailer": "Yume Cards",
+    "url": "https://www.yumecards.ca/products/pokemon-perfect-order-elite-trainer-box?ref=celadon"
+  },
   "Perfect Order Elite Trainer Box|Manta Trading|https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon": {
     "status": "In Stock",
     "price": "$91.68 CAD",
@@ -222,13 +229,6 @@
     "product": "Perfect Order Elite Trainer Box",
     "retailer": "Tistaminis",
     "url": "https://tistaminis.com/products/pokemon-me03-perfect-order-elite-trainer?aff=celadon"
-  },
-  "Perfect Order Elite Trainer Box|Yume Cards|https://www.yumecards.ca/products/pokemon-perfect-order-elite-trainer-box?ref=celadon": {
-    "status": "In Stock",
-    "price": "$99.99 CAD",
-    "product": "Perfect Order Elite Trainer Box",
-    "retailer": "Yume Cards",
-    "url": "https://www.yumecards.ca/products/pokemon-perfect-order-elite-trainer-box?ref=celadon"
   },
   "Perfect Order Elite Trainer Box|Cardboard Hero|https://cardboardhero.com/products/mega-evolution-perfect-order-elite-trainer-box?ref=celadon": {
     "status": "In Stock",
@@ -792,7 +792,7 @@
   },
   "Pitch Black Elite Trainer Box|Yume Cards|https://www.yumecards.ca/products/pokemon-pitch-black-elite-trainer-box?ref=celadon": {
     "status": "In Stock",
-    "price": "$99.99 CAD",
+    "price": "$89.99 CAD",
     "product": "Pitch Black Elite Trainer Box",
     "retailer": "Yume Cards",
     "url": "https://www.yumecards.ca/products/pokemon-pitch-black-elite-trainer-box?ref=celadon"
