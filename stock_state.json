@@ -218,7 +218,7 @@
   },
   "Perfect Order Elite Trainer Box|Manta Trading|https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon": {
     "status": "In Stock",
-    "price": "$91.92 CAD",
+    "price": "$91.02 CAD",
     "product": "Perfect Order Elite Trainer Box",
     "retailer": "Manta Trading",
     "url": "https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon"
@@ -573,13 +573,6 @@
     "retailer": "Just-a-Hobby",
     "url": "https://www.justahobby.store/products/pokemon-chaos-rising-elite-trainer-box-pre-order-may-22nd?ref=celadon"
   },
-  "Chaos Rising Elite Trainer Box|Tistaminis|https://tistaminis.com/products/pokemon-me04-chaos-rising-elite-trainer?aff=celadon": {
-    "status": "In Stock",
-    "price": "$115.00 CAD",
-    "product": "Chaos Rising Elite Trainer Box",
-    "retailer": "Tistaminis",
-    "url": "https://tistaminis.com/products/pokemon-me04-chaos-rising-elite-trainer?aff=celadon"
-  },
   "Chaos Rising Elite Trainer Box|Deck Out Gaming|https://deckoutgaming.ca/products/pokemon-me4-chaos-rising-elite-trainer-box-limit-1-per-person?ref=celadon": {
     "status": "In Stock",
     "price": "$119.99 CAD",
@@ -621,6 +614,13 @@
     "product": "Chaos Rising Elite Trainer Box",
     "retailer": "Banana Games",
     "url": "https://bananagames.ca/products/preorder-pokemon-mega-evolution-chaos-rising-elite-trainer-box?ref=celadon"
+  },
+  "Chaos Rising Elite Trainer Box|Tistaminis|https://tistaminis.com/products/pokemon-me04-chaos-rising-elite-trainer?aff=celadon": {
+    "status": "Out of Stock",
+    "price": "$115.00 CAD",
+    "product": "Chaos Rising Elite Trainer Box",
+    "retailer": "Tistaminis",
+    "url": "https://tistaminis.com/products/pokemon-me04-chaos-rising-elite-trainer?aff=celadon"
   },
   "Chaos Rising Elite Trainer Box|Springer Hobbies|https://springerhobbies.com/products/pokemon-chaos-rising-elite-trainer-box-sealed-case-10-etbs?ref=celadon": {
     "status": "Out of Stock",
