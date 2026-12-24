@@ -202,6 +202,13 @@
     "retailer": "EB Games",
     "url": "https://www.ebgames.ca/Trading%20Cards/Games/962106/celadon"
   },
+  "Perfect Order Elite Trainer Box|Manta Trading|https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon": {
+    "status": "In Stock",
+    "price": "$89.93 CAD",
+    "product": "Perfect Order Elite Trainer Box",
+    "retailer": "Manta Trading",
+    "url": "https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon"
+  },
   "Perfect Order Elite Trainer Box|Poke Jeux|https://www.pokejeux.ca/products/pre-order-pokemon-me03-perfect-order-elite-trainer?ref=celadon": {
     "status": "In Stock",
     "price": "$89.99 CAD",
@@ -215,13 +222,6 @@
     "product": "Perfect Order Elite Trainer Box",
     "retailer": "Yume Cards",
     "url": "https://www.yumecards.ca/products/pokemon-perfect-order-elite-trainer-box?ref=celadon"
-  },
-  "Perfect Order Elite Trainer Box|Manta Trading|https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon": {
-    "status": "In Stock",
-    "price": "$90.56 CAD",
-    "product": "Perfect Order Elite Trainer Box",
-    "retailer": "Manta Trading",
-    "url": "https://mantatrading.com/products/perfect-order-elite-trainer-box-etb?ref=celadon"
   },
   "Perfect Order Elite Trainer Box|Tistaminis|https://tistaminis.com/products/pokemon-me03-perfect-order-elite-trainer?aff=celadon": {
     "status": "In Stock",
@@ -888,19 +888,19 @@
     "retailer": "Yume Cards",
     "url": "https://www.yumecards.ca/collections/english-box/products/pokemon-30th-celebration-elite-trainer-box?ref=celadon"
   },
+  "30th Celebration Elite Trainer Box|Poke Jeux|https://www.pokejeux.ca/collections/pokemon-tcg-preorder/products/pre-order-pokemon-30th-celebration-elite-trainer-box?ref=celadon": {
+    "status": "In Stock",
+    "price": "$169.99 CAD",
+    "product": "30th Celebration Elite Trainer Box",
+    "retailer": "Poke Jeux",
+    "url": "https://www.pokejeux.ca/collections/pokemon-tcg-preorder/products/pre-order-pokemon-30th-celebration-elite-trainer-box?ref=celadon"
+  },
   "30th Celebration Elite Trainer Box|Tistaminis|https://tistaminis.com/products/pokemon-30th-celebration-elite-trainer-box-sept-16-pre-order?aff=celadon": {
     "status": "In Stock",
     "price": "$199.99 CAD",
     "product": "30th Celebration Elite Trainer Box",
     "retailer": "Tistaminis",
     "url": "https://tistaminis.com/products/pokemon-30th-celebration-elite-trainer-box-sept-16-pre-order?aff=celadon"
-  },
-  "30th Celebration Elite Trainer Box|Poke Jeux|https://www.pokejeux.ca/collections/pokemon-tcg-preorder/products/pre-order-pokemon-30th-celebration-elite-trainer-box?ref=celadon": {
-    "status": "In Stock",
-    "price": "$199.99 CAD",
-    "product": "30th Celebration Elite Trainer Box",
-    "retailer": "Poke Jeux",
-    "url": "https://www.pokejeux.ca/collections/pokemon-tcg-preorder/products/pre-order-pokemon-30th-celebration-elite-trainer-box?ref=celadon"
   },
   "30th Celebration Elite Trainer Box|Video Games Plus|https://videogamesplus.ca/products/tcg-pokemon-30th-celebration-elite-trainer-box-pre-order?bg_ref=J3bjb4BGL5": {
     "status": "Out of Stock",
